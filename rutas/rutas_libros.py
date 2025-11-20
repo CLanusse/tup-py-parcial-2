@@ -52,6 +52,7 @@ def agregar_libro():
 def actualizar_libro(ISBN):
     if request.is_json:
         datos = request.json
+        datos['ISBN'] = ISBN # agrego código por si falta en el body o para evitar inconsistencia
         try:
             if 'formato' in datos:
                 libro = LibroDigital.fromDiccionario(datos)

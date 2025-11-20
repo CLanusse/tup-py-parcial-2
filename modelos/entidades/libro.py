@@ -69,5 +69,3 @@ class Libro(ABC):
         if not isinstance(cantidad, int):
             raise ValueError('La cantidad debe ser un entero')
         self.__stock += cantidad
-
-            

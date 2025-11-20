@@ -1,0 +1,21 @@
+[
+    {
+        "dni": 123456,
+        "nombre": "John",
+        "apellido": "Doe",
+        "nombrePadre": "Juan Tomas",
+        "libroPreferido": {
+            "ISBN": 262650401,
+            "titulo": "Theory of Games and Economic Behavior",
+            "autor": "John von Neumann, Oskar Morgenstern",
+            "editorial": "Princeton University Press",
+            "precio": 45.0,
+            "stock": 15,
+            "alto": 23.0,
+            "ancho": 15.0,
+            "grosor": 4.0,
+            "tapaDura": true,
+            "peso": 1.3
+        }
+    }
+]
